@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+bertopic
+scikit-learn
+pandas
+pydantic
